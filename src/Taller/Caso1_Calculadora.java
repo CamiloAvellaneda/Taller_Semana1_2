@@ -30,7 +30,7 @@ public class Caso1_Calculadora {
             case '/': 
                 if (b != 0) return a / b;
                 else {
-                    System.out.println("Error: División por cero.");
+                    System.out.println("Error de Sintaxis: División por cero.");
                     return 0;
                 }
             default:
