@@ -15,6 +15,7 @@ public class Caso4_Contador {
         Caso4_Contador obj3 = new Caso4_Contador();
         Caso4_Contador obj4 = new Caso4_Contador();
 
+        /*COMENTARIO PARA SEGUNDO COMMIT*/
         System.out.println("Total de objetos creados: " + Caso4_Contador.contador);
     }
 }
